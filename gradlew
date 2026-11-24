@@ -213,13 +213,13 @@ set -- \
         -jar "$APP_HOME/gradle/wrapper/gradle-wrapper.jar" \
         "$@"
 
-# Stop when "Xargs" is not available.
+# Stop when "xargs" is not available.
 if ! command -v xargs >/dev/null 2>&1
 then
-    die "Xargs is not available"
+    die "xargs is not available"
 fi
 
-# Use "Xargs" to parse quoted args.
+# Use "xargs" to parse quoted args.
 #
 # With -n1 it outputs one arg per line, with the quotes and backslashes removed.
 #
